@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Phyo Kyaw Kaung — CS student · Security &amp; AI · Yangon</title>
-<meta name="description" content="Computer science student at the University of Information Technology, Yangon. Cybersecurity and AI projects, CTF player, ISO/IEC 27001 associate. See projects, experience and how to get in touch.">
+<meta name="description" content="Computer science student at the University of Information Technology, Yangon. Cybersecurity and AI projects, CTF player, ISO/IEC 27001 associate, Cisco Cybersecurity Essentials. See projects, experience and how to get in touch.">
 <meta property="og:type" content="website"><meta property="og:title" content="Phyo Kyaw Kaung — CS student · Security &amp; AI · Yangon"><meta property="og:description" content="Security and AI projects, CTF player, ISO/IEC 27001 associate. Projects, experience, résumé and contact.">
 <meta name="theme-color" content="#efe4d0">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Phyo Kyaw Kaung","jobTitle":"Computer Science student","affiliation":{"@type":"CollegeOrUniversity","name":"University of Information Technology"},"email":"phyokyawkaung@uit.edu.mm","address":{"@type":"PostalAddress","addressLocality":"Yangon","addressCountry":"MM"},"sameAs":["https://github.com/Phyokyawkaung"]}</script>
@@ -22,6 +22,7 @@ a{color:inherit;text-decoration:none}
 .dm{font-family:Doto,"Space Mono",monospace;font-weight:600}
 @media (hover:hover){body,a,button,canvas{cursor:none}}
 #cur{position:fixed;left:0;top:0;pointer-events:none;z-index:99;transform:translate(-50%,-50%);opacity:0;transition:opacity .25s}
+@media (hover:hover){#cur{will-change:left,top}}
 #cur .cg{display:grid;grid-template-columns:repeat(5,4px);gap:3px;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
 #cur .cg i{width:4px;height:4px;border-radius:50%;background:var(--fg);box-shadow:0 0 0 1.5px rgba(239,228,208,.95);opacity:0;transform:scale(.2);transition:opacity .18s,transform .22s cubic-bezier(.2,1.6,.4,1)}
 #cur .cg i.on{opacity:1;transform:scale(1)}
@@ -312,6 +313,12 @@ nav button.on,.tools button.on{background:var(--fg);color:var(--bg)}
  .brief{grid-template-columns:1fr}
  .why button,.path{flex:0 1 auto}
 }
+@media (min-width:761px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1700px){.cards{grid-template-columns:repeat(4,1fr)}}
+.cb{position:relative;z-index:1;max-width:100%}
+.cd{display:block;margin-top:10px;color:var(--mute)}
+.cd.lk{color:var(--accent);width:max-content;border-bottom:1px dotted var(--accent);padding:4px 0}
+@media (hover:hover){.cd.lk:hover{color:var(--fg);border-color:var(--fg)}}
 </style>
 </head>
 <body>
@@ -350,7 +357,7 @@ nav button.on,.tools button.on{background:var(--fg);color:var(--bg)}
   <div class="abl">
   <p class="rv" id="ab">I am an IT student and creative lead who builds things that are secure, smart, and well set in type.</p>
   <p class="small rv">Technology, translation and photography-club leadership have taught me customer engagement, content planning and how to talk professionally with senior administration and outside officials. I'm a CTF player and a second-year undergraduate at the University of Information Technology.</p>
-  <div class="stats rv"><div class="st"><b class="dm" data-n="5">00</b><span class="m">Projects</span></div><div class="st"><b class="dm" data-n="2">00</b><span class="m">Certifications</span></div><div class="st"><b class="dm" data-n="3">00</b><span class="m">Languages</span></div><div class="st"><b class="dm" data-n="3">00</b><span class="m">Roles</span></div></div>
+  <div class="stats rv"><div class="st"><b class="dm" data-n="6">00</b><span class="m">Projects</span></div><div class="st"><b class="dm" data-n="3">00</b><span class="m">Certifications</span></div><div class="st"><b class="dm" data-n="3">00</b><span class="m">Languages</span></div><div class="st"><b class="dm" data-n="3">00</b><span class="m">Roles</span></div></div>
   </div>
   <!-- To use your own photo: upload it to the repo (e.g. portrait.jpg) and set data-src="portrait.jpg" below -->
   <div class="abr rv"><div class="ptr" data-src=""><canvas id="pt" aria-label="Halftone portrait"></canvas></div><span class="m cap">Phyo Kyaw Kaung · Yangon</span></div>
@@ -374,11 +381,16 @@ nav button.on,.tools button.on{background:var(--fg);color:var(--bg)}
       <div><h3>Minimax Defense</h3><p>Moving Target Defense with the Minimax algorithm: the defender plans moves ahead against an attacker.</p></div>
       <div class="foot m"><span>Python</span><span>↗</span></div>
     </a>
+    <a class="card rv" data-repo="Local_Security-System" href="https://github.com/Phyokyawkaung/Local_Security-System" target="_blank" rel="noopener" data-c="OPEN">
+      <div class="top"><span class="dm">04</span><span class="m">Cyber Security</span></div>
+      <div><h3>Local Security System</h3><p>Sentry: a local security dashboard built with Flask. Password checker and generator, file integrity monitor, AES-256-GCM file encryption and an encrypted password vault in one place.</p></div>
+      <div class="foot m"><span>Python</span><span>↗</span></div>
+    </a>
   </div>
-  <div class="pg" id="pg" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+  <div class="pg" id="pg" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
   <div class="sub m rv">Also built — university coursework</div>
-  <div class="li rv"><span class="dm">04</span><div><h3>Social Interaction Cafe</h3><p>A full website with a database behind it.</p></div><span class="m">HTML · CSS · JS · PHP · MySQL</span></div>
-  <div class="li rv"><span class="dm">05</span><div><h3>Robotic Car Weather Alert</h3><p>A weather alert system for an autonomous robotic car.</p></div><span class="m">IoT · Embedded</span></div>
+  <div class="li rv"><span class="dm">05</span><div><h3>Social Interaction Cafe</h3><p>A full website with a database behind it.</p></div><span class="m">HTML · CSS · JS · PHP · MySQL</span></div>
+  <div class="li rv"><span class="dm">06</span><div><h3>Robotic Car Weather Alert</h3><p>A weather alert system for an autonomous robotic car.</p></div><span class="m">IoT · Embedded</span></div>
 </section>
 
 <section class="xp" id="xp">
@@ -396,6 +408,7 @@ nav button.on,.tools button.on{background:var(--fg);color:var(--bg)}
   <div class="cert rv">
     <div data-w="27001"><span class="m">Skillfront</span><b>ISO/IEC 27001:2022 Information Security Associate™</b></div>
     <div data-w="ITPEC"><span class="m">Myanmar Computer Federation</span><b>IT Passport Examination (ITPEC)</b></div>
+    <div data-w="CISCO"><span class="m">Cisco Networking Academy</span><div class="cb"><b>Cybersecurity Essentials</b><span class="m cd">Junior Cybersecurity Analyst Career Path · 70 hours · 29 Nov 2026</span><a class="m cd lk" href="Cisco_Cybersecurity_Essentials_Certificate.pdf" target="_blank" rel="noopener" data-c="VIEW">View certificate ↗</a></div></div>
   </div>
 </section>
 
@@ -465,7 +478,7 @@ const mode=d?(lab==='DRAG'?'move':'arrow'):t.closest('input,textarea,[contentedi
 addEventListener('pointerdown',()=>cur.classList.add('press'));addEventListener('pointerup',()=>cur.classList.remove('press'));
 // hero letters dodge the cursor
 const ls=$$('#name span'),st=ls.map(()=>({x:0,y:0,r:0,w:400}));
-(function l(){cx+=(x-cx)*.28;cy+=(y-cy)*.28;cur.style.left=cx+'px';cur.style.top=cy+'px';
+(function l(){cx+=(x-cx)*.6;cy+=(y-cy)*.6;cur.style.left=cx+'px';cur.style.top=cy+'px';
 if(scrollY<innerHeight)ls.forEach((t,k)=>{const q=st[k],b=t.getBoundingClientRect(),dx=b.left+b.width/2-q.x-x,dy=b.top+b.height/2-q.y-y,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/230);q.x+=(dx/d*f*75-q.x)*.12;q.y+=(dy/d*f*75-q.y)*.12;q.r+=(dx/d*f*20-q.r)*.12;q.w+=(400+f*420-q.w)*.12;t.style.transform=`translate(${q.x}px,${q.y}px) rotate(${q.r}deg)`;t.style.fontVariationSettings=`"wght" ${Math.round(q.w)}`});
 requestAnimationFrame(l)})();
 // letter trail (whole page, behind content, skips text blocks)
@@ -532,7 +545,7 @@ const menu=$('#menu'),opn=o=>{menu.classList.toggle('open',o);menu.setAttribute(
 $('#mn').onclick=()=>opn(true);$('#mc').onclick=()=>opn(false);$$('#menu a').forEach(a=>a.addEventListener('click',()=>opn(false)));addEventListener('keydown',e=>{if(e.key=='Escape')opn(false)});
 // swipeable project cards with dot pager
 const cds=$('.cards'),pgs=$$('#pg i');
-cds.addEventListener('scroll',()=>{const c=cds.children[0],i=Math.round(cds.scrollLeft/(c.offsetWidth+14));pgs.forEach((d,k)=>d.classList.toggle('on',k==Math.min(i,2)))},{passive:true});
+cds.addEventListener('scroll',()=>{const c=cds.children[0],i=Math.round(cds.scrollLeft/(c.offsetWidth+14));pgs.forEach((d,k)=>d.classList.toggle('on',k==Math.min(i,pgs.length-1)))},{passive:true});
 pgs.forEach((d,k)=>d.onclick=()=>cds.children[k].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'}));
 // tap a language to flip it
 $$('.lang').forEach(l=>l.addEventListener('click',()=>l.classList.toggle('on')));
@@ -645,8 +658,8 @@ const mailHref=r=>`mailto:${MAIL}?subject=${encodeURIComponent('['+r+'] Hello Ph
 const setReason=r=>{reason=r;$$('[data-mail]').forEach(a=>a.href=mailHref(r));$$('#why button').forEach(b=>b.classList.toggle('on',b.dataset.r==r))};
 $$('#why button').forEach(b=>b.addEventListener('click',()=>{setReason(b.dataset.r);blip(660,.04)}));
 const PATHS={
-hire:{h:'The 20-second version',l:['Second-year CS student at the University of Information Technology (UIT), Yangon.','Security: ISO/IEC 27001:2022 Information Security Associate, CTF player, and builder of Minimax Defense.','Leadership: Vice President of the university Photography Club (2024–25), handling budgets, venues and logistics with senior staff.','Languages: Burmese (native), English (professional), Japanese (studying for N3).'],c:[['Email me','mail:Role or internship','pri'],['Résumé (PDF)','cv'],['See experience','#xp']],rec:['xp','cert','lang'],why:'Role or internship'},
-collab:{h:'What I have built',l:['Shop Decision AI: decision support for Myanmar online shop owners (JavaScript).','Pipilapu NASA: NASA Space Apps Challenge 2026, built with a team of five (Python).','Minimax Defense: moving-target defense using the Minimax algorithm (Python).','Also a PHP and MySQL website, and a weather-alert system for a robotic car.'],c:[['See projects','#work','pri'],['GitHub','https://github.com/Phyokyawkaung'],['Email me','mail:Project collaboration']],rec:['work'],why:'Project collaboration'},
+hire:{h:'The 20-second version',l:['Second-year CS student at the University of Information Technology (UIT), Yangon.','Security: ISO/IEC 27001:2022 Information Security Associate, Cisco Cybersecurity Essentials (Nov 2026), CTF player, and builder of Minimax Defense and a local security dashboard.','Leadership: Vice President of the university Photography Club (2024–25), handling budgets, venues and logistics with senior staff.','Languages: Burmese (native), English (professional), Japanese (studying for N3).'],c:[['Email me','mail:Role or internship','pri'],['Résumé (PDF)','cv'],['See experience','#xp']],rec:['xp','cert','lang'],why:'Role or internship'},
+collab:{h:'What I have built',l:['Shop Decision AI: decision support for Myanmar online shop owners (JavaScript).','Pipilapu NASA: NASA Space Apps Challenge 2026, built with a team of five (Python).','Minimax Defense: moving-target defense using the Minimax algorithm (Python).','Local Security System (Sentry): a Flask dashboard with a password checker, file integrity monitor and AES-256 encryption.','Also a PHP and MySQL website, and a weather-alert system for a robotic car.'],c:[['See projects','#work','pri'],['GitHub','https://github.com/Phyokyawkaung'],['Email me','mail:Project collaboration']],rec:['work'],why:'Project collaboration'},
 ctf:{h:'Flag hunters welcome',l:['I play CTFs, and I hid three flags in this page.','One lives in the clock widget, one in the Morse key, one in the Reflex game.','When you are done, beat my Snake score on the Glyph display.'],c:[['Take me to the games','#small','pri'],['Open the Glyph display','#glyph'],['Say hi','mail:CTF team-up']],rec:['small','glyph'],why:'CTF team-up'},
 look:{h:'The quick look',l:['Projects, a timeline, certifications and languages, in that order.','Then the toys: a cipher, a Morse key, a reflex game and a dot-matrix Snake.'],c:[['Take me to Projects','#work','pri'],['Résumé (PDF)','cv']],rec:[]}};
 const bh=$('#bh'),bl=$('#bl'),bc=$('#bc');
